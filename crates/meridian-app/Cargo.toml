@@ -1,0 +1,21 @@
+[package]
+name = "meridian-app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+meridian-core   = { path = "../meridian-core" }
+meridian-cv     = { path = "../meridian-cv" }
+meridian-ingest = { path = "../meridian-ingest" }
+meridian-ui     = { path = "../meridian-ui" }
+meridian-data   = { path = "../meridian-data" }
+bevy               = { workspace = true }
+bevy_egui          = { workspace = true }
+image              = { workspace = true }
+tracing            = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde              = { workspace = true }
+serde_json         = { workspace = true }
+rfd                = { workspace = true }
+dirs               = { workspace = true }
+memmap2            = "0.9"

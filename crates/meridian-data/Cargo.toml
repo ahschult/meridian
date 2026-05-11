@@ -1,0 +1,17 @@
+[package]
+name = "meridian-data"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+parquet = ["dep:arrow2", "dep:parquet2"]
+
+[dependencies]
+quick-xml  = { workspace = true }
+xlsxwriter = { workspace = true }
+serde      = { workspace = true }
+serde_json = { workspace = true }
+tracing    = { workspace = true }
+csv        = { workspace = true }
+arrow2     = { version = "0.18", optional = true, features = ["io_parquet"] }
+parquet2   = { version = "0.17", optional = true }
