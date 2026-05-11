@@ -1,6 +1,6 @@
 # Meridian
 
-Real-time computer vision analytics system built in Rust. Ingests live and recorded video, runs an ML inference pipeline, and produces structured per-object metrics — all within a single binary using a data-driven ECS architecture.
+Real-time computer vision analytics system built in Rust. Ingests live and recorded video, runs an ML inference pipeline, and produces structured per-object metrics — all within a single binary using a data-driven ECS architecture. Sanitized from private repo.
 
 ---
 
